@@ -15,7 +15,7 @@ const galleryRoutes = require('./routes/gallery');
 const app = express();
 
 app.use(cors({
-  origin: "https://mmsblog.com",
+  origin: ["https://mmsblog.com", "https://www.mmsblog.com"],
   credentials: true,
 }));
 app.use(express.json());
